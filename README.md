@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="RJ Analytics logo" width="88">
+<img src="assets/logo1.png" alt="RJ Analytics logo" width="88">
 
 # RJ Analytics · Data Analytics Portfolio
 
