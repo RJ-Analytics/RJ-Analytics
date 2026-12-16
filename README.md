@@ -4,7 +4,7 @@
 
 # RJ Analytics · Data Analytics Portfolio
 
-**Rodney J. Mulondo** · Junior Data Analyst · Kampala, Uganda
+**Rodney J. Mulondo** · Data Analyst · Kampala, Uganda
 
 *Turning messy data into clear charts and plain answers you can act on.*
 
@@ -67,7 +67,7 @@ The detailed breakdown of each project (the question, what I did, what I found) 
 
 ## Get in touch
 
-I'm available now for junior data analyst roles, remote or hybrid.
+I'm available now for data analyst roles, remote or hybrid.
 
 <table>
   <tr>
