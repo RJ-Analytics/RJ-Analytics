@@ -11,9 +11,9 @@
 <br>
 
 <a href="https://github.com/rj-analytics"><img src="assets/icons/github.svg" alt="GitHub" height="20"></a>&nbsp;
-<a href="https://rj-analytics.github.io"><img src="assets/icons/web.svg" alt="Portfolio site" height="20"></a>&nbsp;
-<a href="https://linkedin.com/in/rj-analytics"><img src="assets/icons/linkedin.svg" alt="LinkedIn" height="20"></a>&nbsp;
-<a href="mailto:hello@rjanalytics.dev"><img src="assets/icons/gmail.svg" alt="Email" height="20"></a>
+<a href="https://github.com/rj-analytics"><img src="assets/icons/web.svg" alt="Portfolio site" height="20"></a>&nbsp;
+<a href="https://linkedin.com/in/rodney-j-mulondo"><img src="assets/icons/linkedin.svg" alt="LinkedIn" height="20"></a>&nbsp;
+<a href="mailto:rodneymjb@yahoo.com"><img src="assets/icons/gmail.svg" alt="Email" height="20"></a>
 
 </div>
 
