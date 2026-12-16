@@ -46,7 +46,7 @@ The datasets used in these projects are synthetic and were created for portfolio
   </tr>
 </table>
 
-The simple breakdown of each project (the question, what I did, what I found) is on the [portfolio site](https://rj-analytics.github.io#work).
+The detailed breakdown of each project (the question, what I did, what I found) is in the [Projects Repository](https://github.com/RJ-Analytics/Portfolio-Projects).
 
 <div align="center">
   
@@ -63,20 +63,7 @@ The simple breakdown of each project (the question, what I did, what I found) is
 
 </div>
 
-## Where to find my work
-
-<table>
-  <tr>
-    <td><img src="assets/icons/web.svg" height="20" alt=""></td>
-    <td><a href="https://rj-analytics.github.io"><b>Portfolio site</b></a></td>
-    <td>The two projects, start to finish</td>
-  </tr>
-  <tr>
-    <td><img src="assets/icons/github.svg" height="20" alt=""></td>
-    <td><a href="https://github.com/rj-analytics"><b>GitHub</b></a></td>
-    <td>Code, SQL and this site's source</td>
-  </tr>
-</table>
+<div align="center">
 
 ## Get in touch
 
@@ -96,6 +83,8 @@ I'm available now for junior data analyst roles, remote or hybrid.
     <td><a href="https://github.com/rj-analytics">github.com/rj-analytics</a></td>
   </tr>
 </table>
+
+</div>
 
 <div align="center">
 
